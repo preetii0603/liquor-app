@@ -1,0 +1,8 @@
+.gimage{
+    background-image: url(https://preview.colorlib.com/theme/liquorstore/images/about.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;   /* REQUIRED */
+    width: 100%;
+    border-radius: 10px;
+}

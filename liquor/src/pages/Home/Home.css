@@ -1,0 +1,19 @@
+.bb {
+    background-color: rgb(3, 97, 97);
+    color: brown;
+    width: 140px;
+    height: 140px;
+    border-radius: 80%;
+    font-style: italic;
+}
+
+.gimage{
+    background-image: url(https://preview.colorlib.com/theme/liquorstore/images/about.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;   /* REQUIRED */
+    width: 100%;
+    border-radius: 10px;
+}
+
+ 
